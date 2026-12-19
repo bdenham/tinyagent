@@ -1,0 +1,5 @@
+openai
+python-dotenv
+requests
+# macOS system Python 3.9 uses LibreSSL; urllib3 1.x avoids its compatibility warning.
+urllib3<2
